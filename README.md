@@ -73,6 +73,6 @@ The core engine applies fundamental **Data Structures and Algorithms** for perfo
 ## 👥 Team & Contributors
 
 Developed collaboratively by:
-- **Project Lead & Developer**
+- **Wania Faisal**
 - **Fatima**
 - **Zuha**
